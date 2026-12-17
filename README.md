@@ -16,6 +16,7 @@
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/OmkarVardhanNagilla/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/OmkarVardhanNagilla/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## String
 |  |
 | ------- |
@@ -24,4 +25,8 @@
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/OmkarVardhanNagilla/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/OmkarVardhanNagilla/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
