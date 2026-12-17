@@ -11,4 +11,16 @@
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/OmkarVardhanNagilla/LeetCode/tree/master/2413-smallest-even-multiple) |
+## Array
+|  |
+| ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/OmkarVardhanNagilla/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## String
+|  |
+| ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/OmkarVardhanNagilla/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Simulation
+|  |
+| ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/OmkarVardhanNagilla/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 <!---LeetCode Topics End-->
